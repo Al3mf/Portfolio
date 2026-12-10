@@ -24,6 +24,8 @@ import {
   SiGoogleanalytics,
   SiGooglecolab,
   SiDiscord,
+  SiUbuntu,
+  SiKalilinux,
 } from "react-icons/si";
 import { VscAzure, VscAzureDevops } from "react-icons/vsc";
 import { TbBrandCSharp, TbBrandVisualStudio } from "react-icons/tb";
@@ -43,6 +45,7 @@ import {
   LuGauge,
   LuSparkles,
   LuScanFace,
+  LuCloud,
 } from "react-icons/lu";
 
 /**
@@ -70,8 +73,14 @@ const ICONS: Record<string, IconType> = {
   // Databases
   PostgreSQL: SiPostgresql,
   "Microsoft SQL Server": LuServer,
+  "SQL Server": LuServer,
   SQLite: SiSqlite,
   MongoDB: SiMongodb,
+
+  // Linux & cloud (Simple Icons no longer ships an AWS mark)
+  Ubuntu: SiUbuntu,
+  "Kali Linux": SiKalilinux,
+  AWS: LuCloud,
 
   // Tooling & Agile
   Git: SiGit,
